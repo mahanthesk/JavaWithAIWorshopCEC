@@ -1,0 +1,19 @@
+package com.arrayinjava;
+
+import java.util.Arrays;
+
+public class Array1 {
+	public static void main(String[] args) {
+		int arr[] = new int[3]; // size -1 --> 3-1 -->2
+		arr[0]= 120;
+		arr[1] = 130;
+		arr[2] = 140;
+		System.out.println(arr[1]);
+		System.out.println(Arrays.toString(arr));
+		//for-each 
+		for(int ele : arr) {
+			System.out.println(ele);
+		}
+		
+	}
+}
