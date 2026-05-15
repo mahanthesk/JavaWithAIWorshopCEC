@@ -1,0 +1,192 @@
+STring com:
+===========
+1. == :
+=======
+* reference type (address)
+2. equals():
+============
+* value comp
+
+3. compareTo:
+=============
+* value comp
+	1. string1 == string2 --->0
+	2. strng1 > string2 --->1
+	3. string 2 > string1 ---> <0
+
+
+STring creation:
+================
+1. string literal:
+==================
+ 
+2. using new keyword:
+=====================
+String str3 = new String("pavan");
+
+
+looping statements:
+===================
+1. for loop:
+============
+* when we know the no of iterations
+
+syntax:
+=======
+for(ini;cond;inc/dec){
+	//code
+}
+
+
+2. while:
+=========
+* when we don't know the no of iterations
+* pre-check 
+
+syntax:
+=======
+ini;
+
+while(cond){
+	//code
+	inc/dec
+}
+
+3. do-while:
+============
+* when we don't know the no of iterations
+* post-check 
+
+
+ini;
+
+do{
+	//code
+	inc/dec
+}while(cond);
+
+
+4. for each / en forloop:
+=========================
+* to print values inside array, string.....
+
+for(var_name : source){
+	//code
+}
+
+
+
+
+for loop:
+=========
+1 ----> 30
+
+3 --> fizz
+5 --> buzz
+3 & 5 --> fizzbuzz
+	--> 15,30,45,60, ...(15)
+
+1 2 fizz 4 buzz fizz 7 8 fizz buzz ....... 14 fizzbuzz ......
+
+
+
+
+
+class and object:
+=================
+
+class:
+======
+* class is a represents the state and behaviour of an object.
+* state ---> instance variables.
+* behaviour--> actions / methods.
+
+
+* instance is also known as object.
+
+syntax:
+=======
+class class_name{
+	//state
+
+	//behaviour
+}
+
+Object:
+=======
+* It is a implementation of class / instance of class.
+
+sytax:
+======
+class_name obj = new class_name();
+
+
+* inside .java file can we defined multiple classes or not ---> YES
+* inside .java file can we defined multiple public classes or not --> NO
+
+* class will not take memory in computer (blueprint)
+* objects will take a memory in computer
+
+* static members belongs to class not object.
+
+
+IN java we have 4 access specifier/modifier :
+=============================================
+1. public (anywhere)
+2. private (within the same class)
+3. protected (same package and sub class of different package)
+4. default ---> default by java (within package)
+
+
+
+
+
+methods / fucntions:
+====================
+retrun_type fun_name(para){
+	//code
+}
+
+//call
+fun_name(args);
+
+// write a function name called "add" to take two values as parament and retrun addition of that.
+
+int add(int a , int b){
+	return a+b;
+}
+
+int res = add(20,30);
+syso(res);
+
+
+
+Constructors:
+=============
+* it is special type of method where name of constructor is same as class name.
+* constructor does not have return type.
+* we can defined multiple constructor for a same class
+
+types of constructor:
+=====================
+1. default constructor
+2. parameterized constructor.
+
+syntax:
+=======
+constructor_name(para){
+	//code
+}
+
+this:
+=====
+* this a key world that will point to current instance / object of a class 
+
+
+toString():
+===========
+* it is special method it will call automatically when we print directly object
+
+
+
+
