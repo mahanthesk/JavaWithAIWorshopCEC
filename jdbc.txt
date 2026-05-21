@@ -1,0 +1,158 @@
+Employees:
+==========
+1. id pri auto
+2. name varchar
+3. dept varchar
+4. salary double
+
+try with resources:
+===================
+* it will automatically close the file db connection.
+
+
+
+fetchAllEmployees()
+upadteEmployeeSalaryUsingId()
+deleteEmployeeUsingId()
+
+
+MySQL -u root -p
+
+
+
+
+
+
+
+
+
+Create a simple  College Website Project 
+
+Project Requirements
+====================
+Create the following pages: add some dummy content
+
+index.html → Home Page
+courses.html → Courses Page
+admission.html → Admission Page
+gallery.html → Gallery Page
+contact.html → Contact Page
+
+Functionality:
+=============
+Add a simple navigation menu in all pages.
+When the user clicks:
+=====================
+home → open index.html --> get
+courses → open courses.html --> get
+admission → open admission.html -->get
+gallery → open gallery.html -->get
+contact → open contact.html -->get
+
+* Use only simple page redirection/navigation.
+
+
+
+
+
+
+
+
+http://localhost:8080/FIrstWebApp/hello?name=%22pavan%22
+
+% in 1, 10, 24
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+https://tinyurl.com/crud-project
+
+
+
+steps to create maven project:
+==============================
+
+file --> new --> maven project --> next
+
+catalog (internal) --> search webapp --> select webapp
+
+give group-id 
+     artifact- id
+     package
+
+finish
+
+
+
+
+Dynamic web Project :
+=====================
+* we need to download jar file manually from the chrome and need to configure manually and need to maintain versions manually
+* if something get wrong in versions project will crashed.
+* need to add server tomcat manually
+
+
+Maven webapp Project:
+=====================
+* need to add dependencies manually from maven respository and need to maintain versions manually
+* if something get wrong in versions project will crashed.
+* need to add server tomcat manually
+
+
+Maven for SpringBoot:
+=====================
+* to overcome all this drawback we should go for spring or spring boot.
+
+
+dependencies:
+=============
+* spring web ---> to develop web application
+* thymleaf ---> used to render html and write java code in html.(server template engine)
+* spring security --> to use security
+* java mail ---> to send mail
+* devtools --> to auto reload the project when changes applied
+
+MVC
+===
+Create packages:
+================
+* create within main package.
+1. controller ---> for backend purpose
+2. model ---> for tables
+3. service ---> for business logic
+4. repository ---> for communication with db.
+
+
+
+https://tinyurl.com/springboot-doc
+
+
+* to send data from server to client --> Model
+* to send data from client to server --> ModelAttribute
+* to send flash messages from server to client --> RedirectAttributes (ex: student created successfully)
+* to validate the form we use --> BindingResult
+
+
+
+
+
+
+
+
+
+
+
+
+
